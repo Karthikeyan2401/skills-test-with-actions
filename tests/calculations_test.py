@@ -68,3 +68,15 @@ def test_get_nth_fibonacci_ten():
 
     # Assert
     assert result == 89
+
+
+def test_get_nth_fibonacci_twenty():
+    """Test with n=20."""
+    # Arrange
+    n = 20
+
+    # Act
+    result = get_nth_fibonacci(n)
+
+    # Assert
+    assert result == 6765
